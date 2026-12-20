@@ -1,4 +1,4 @@
-Hi 👋 My name is Economu Teo-Antonio
+Hi 👋 My name is Teo-Antonio Economu
 ===============================
 
 I'm a Full-Stack Developer based in Bucharest!
